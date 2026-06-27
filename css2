@@ -1,0 +1,7 @@
+﻿@font-face {
+  font-family: 'Sofia';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(s/sofia/v15/8QIHdirahM3j_vu-.ttf) format('truetype');
+}

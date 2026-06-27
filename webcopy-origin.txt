@@ -1,0 +1,368 @@
+Uri: https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap
+File Name: C:\Downloaded Web Sites\html.rrdevs.net\css2-1
+Content Type: text/css
+
+Uri: https://fonts.googleapis.com/css2?family=Sofia&display=swap
+File Name: C:\Downloaded Web Sites\html.rrdevs.net\css2
+Content Type: text/css
+
+Uri: https://fonts.gstatic.com/s/plusjakartasans/v12/LDIbaomQNQcsA88c7O9yZ4KMCoOg4IA6-91aHEjcWuA_907NSg.ttf
+File Name: C:\Downloaded Web Sites\html.rrdevs.net\s\plusjakartasans\v12\LDIbaomQNQcsA88c7O9yZ4KMCoOg4IA6-91aHEjcWuA_907NSg.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/plusjakartasans/v12/LDIbaomQNQcsA88c7O9yZ4KMCoOg4IA6-91aHEjcWuA_d0nNSg.ttf
+File Name: C:\Downloaded Web Sites\html.rrdevs.net\s\plusjakartasans\v12\LDIbaomQNQcsA88c7O9yZ4KMCoOg4IA6-91aHEjcWuA_d0nNSg.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/plusjakartasans/v12/LDIbaomQNQcsA88c7O9yZ4KMCoOg4IA6-91aHEjcWuA_KU7NSg.ttf
+File Name: C:\Downloaded Web Sites\html.rrdevs.net\s\plusjakartasans\v12\LDIbaomQNQcsA88c7O9yZ4KMCoOg4IA6-91aHEjcWuA_KU7NSg.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/plusjakartasans/v12/LDIbaomQNQcsA88c7O9yZ4KMCoOg4IA6-91aHEjcWuA_KUnNSg.ttf
+File Name: C:\Downloaded Web Sites\html.rrdevs.net\s\plusjakartasans\v12\LDIbaomQNQcsA88c7O9yZ4KMCoOg4IA6-91aHEjcWuA_KUnNSg.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/plusjakartasans/v12/LDIbaomQNQcsA88c7O9yZ4KMCoOg4IA6-91aHEjcWuA_m07NSg.ttf
+File Name: C:\Downloaded Web Sites\html.rrdevs.net\s\plusjakartasans\v12\LDIbaomQNQcsA88c7O9yZ4KMCoOg4IA6-91aHEjcWuA_m07NSg.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/plusjakartasans/v12/LDIbaomQNQcsA88c7O9yZ4KMCoOg4IA6-91aHEjcWuA_qU7NSg.ttf
+File Name: C:\Downloaded Web Sites\html.rrdevs.net\s\plusjakartasans\v12\LDIbaomQNQcsA88c7O9yZ4KMCoOg4IA6-91aHEjcWuA_qU7NSg.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/plusjakartasans/v12/LDIbaomQNQcsA88c7O9yZ4KMCoOg4IA6-91aHEjcWuA_TknNSg.ttf
+File Name: C:\Downloaded Web Sites\html.rrdevs.net\s\plusjakartasans\v12\LDIbaomQNQcsA88c7O9yZ4KMCoOg4IA6-91aHEjcWuA_TknNSg.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/plusjakartasans/v12/LDIZaomQNQcsA88c7O9yZ4KMCoOg4KozySKCdSNG9OcqYQ0lCR_Q.ttf
+File Name: C:\Downloaded Web Sites\html.rrdevs.net\s\plusjakartasans\v12\LDIZaomQNQcsA88c7O9yZ4KMCoOg4KozySKCdSNG9OcqYQ0lCR_Q.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/plusjakartasans/v12/LDIZaomQNQcsA88c7O9yZ4KMCoOg4KozySKCdSNG9OcqYQ0XCR_Q.ttf
+File Name: C:\Downloaded Web Sites\html.rrdevs.net\s\plusjakartasans\v12\LDIZaomQNQcsA88c7O9yZ4KMCoOg4KozySKCdSNG9OcqYQ0XCR_Q.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/plusjakartasans/v12/LDIZaomQNQcsA88c7O9yZ4KMCoOg4KozySKCdSNG9OcqYQ17CR_Q.ttf
+File Name: C:\Downloaded Web Sites\html.rrdevs.net\s\plusjakartasans\v12\LDIZaomQNQcsA88c7O9yZ4KMCoOg4KozySKCdSNG9OcqYQ17CR_Q.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/plusjakartasans/v12/LDIZaomQNQcsA88c7O9yZ4KMCoOg4KozySKCdSNG9OcqYQ2lCR_Q.ttf
+File Name: C:\Downloaded Web Sites\html.rrdevs.net\s\plusjakartasans\v12\LDIZaomQNQcsA88c7O9yZ4KMCoOg4KozySKCdSNG9OcqYQ2lCR_Q.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/plusjakartasans/v12/LDIZaomQNQcsA88c7O9yZ4KMCoOg4KozySKCdSNG9OcqYQ2lDh_Q.ttf
+File Name: C:\Downloaded Web Sites\html.rrdevs.net\s\plusjakartasans\v12\LDIZaomQNQcsA88c7O9yZ4KMCoOg4KozySKCdSNG9OcqYQ2lDh_Q.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/plusjakartasans/v12/LDIZaomQNQcsA88c7O9yZ4KMCoOg4KozySKCdSNG9OcqYQ37Dh_Q.ttf
+File Name: C:\Downloaded Web Sites\html.rrdevs.net\s\plusjakartasans\v12\LDIZaomQNQcsA88c7O9yZ4KMCoOg4KozySKCdSNG9OcqYQ37Dh_Q.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/plusjakartasans/v12/LDIZaomQNQcsA88c7O9yZ4KMCoOg4KozySKCdSNG9OcqYQ3CDh_Q.ttf
+File Name: C:\Downloaded Web Sites\html.rrdevs.net\s\plusjakartasans\v12\LDIZaomQNQcsA88c7O9yZ4KMCoOg4KozySKCdSNG9OcqYQ3CDh_Q.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/sofia/v15/8QIHdirahM3j_vu-.ttf
+File Name: C:\Downloaded Web Sites\html.rrdevs.net\s\sofia\v15\8QIHdirahM3j_vu-.ttf
+Content Type: font/ttf
+
+Uri: https://html.rrdevs.net/routex/404.html
+File Name: C:\Downloaded Web Sites\html.rrdevs.net\routex\404.html.htm
+Content Type: text/html
+
+Uri: https://html.rrdevs.net/routex/about-us.html
+File Name: C:\Downloaded Web Sites\html.rrdevs.net\routex\about-us.html.htm
+Content Type: text/html
+
+Uri: https://html.rrdevs.net/routex/assets/css/main.css
+File Name: C:\Downloaded Web Sites\html.rrdevs.net\routex\assets\css\main.css
+Content Type: text/css
+
+Uri: https://html.rrdevs.net/routex/assets/css/plugins/swiper.min.css
+File Name: C:\Downloaded Web Sites\html.rrdevs.net\routex\assets\css\plugins\swiper.min.css
+Content Type: text/css
+
+Uri: https://html.rrdevs.net/routex/assets/css/vendor/animate.min.css
+File Name: C:\Downloaded Web Sites\html.rrdevs.net\routex\assets\css\vendor\animate.min.css
+Content Type: text/css
+
+Uri: https://html.rrdevs.net/routex/assets/css/vendor/bootstrap.min.css
+File Name: C:\Downloaded Web Sites\html.rrdevs.net\routex\assets\css\vendor\bootstrap.min.css
+Content Type: text/css
+
+Uri: https://html.rrdevs.net/routex/assets/css/vendor/custom-font.css
+File Name: C:\Downloaded Web Sites\html.rrdevs.net\routex\assets\css\vendor\custom-font.css
+Content Type: text/css
+
+Uri: https://html.rrdevs.net/routex/assets/css/vendor/fontawesome-pro.css
+File Name: C:\Downloaded Web Sites\html.rrdevs.net\routex\assets\css\vendor\fontawesome-pro.css
+Content Type: text/css
+
+Uri: https://html.rrdevs.net/routex/assets/css/vendor/magnific-popup.css
+File Name: C:\Downloaded Web Sites\html.rrdevs.net\routex\assets\css\vendor\magnific-popup.css
+Content Type: text/css
+
+Uri: https://html.rrdevs.net/routex/assets/css/vendor/odometer.min.css
+File Name: C:\Downloaded Web Sites\html.rrdevs.net\routex\assets\css\vendor\odometer.min.css
+Content Type: text/css
+
+Uri: https://html.rrdevs.net/routex/assets/css/vendor/spacing.css
+File Name: C:\Downloaded Web Sites\html.rrdevs.net\routex\assets\css\vendor\spacing.css
+Content Type: text/css
+
+Uri: https://html.rrdevs.net/routex/assets/imgs/banner-1/banner-bg-ball-shape.png
+File Name: C:\Downloaded Web Sites\html.rrdevs.net\routex\assets\imgs\banner-1\banner-bg-ball-shape.png
+Content Type: image/png
+
+Uri: https://html.rrdevs.net/routex/assets/imgs/banner-1/banner-left-towor.png
+File Name: C:\Downloaded Web Sites\html.rrdevs.net\routex\assets\imgs\banner-1\banner-left-towor.png
+Content Type: image/png
+
+Uri: https://html.rrdevs.net/routex/assets/imgs/banner-1/banner-man-img.png
+File Name: C:\Downloaded Web Sites\html.rrdevs.net\routex\assets\imgs\banner-1\banner-man-img.png
+Content Type: image/png
+
+Uri: https://html.rrdevs.net/routex/assets/imgs/banner-1/banner-right-towor.png
+File Name: C:\Downloaded Web Sites\html.rrdevs.net\routex\assets\imgs\banner-1\banner-right-towor.png
+Content Type: image/png
+
+Uri: https://html.rrdevs.net/routex/assets/imgs/brands/black-brands/black-brands1.png
+File Name: C:\Downloaded Web Sites\html.rrdevs.net\routex\assets\imgs\brands\black-brands\black-brands1.png
+Content Type: image/png
+
+Uri: https://html.rrdevs.net/routex/assets/imgs/brands/black-brands/black-brands2.png
+File Name: C:\Downloaded Web Sites\html.rrdevs.net\routex\assets\imgs\brands\black-brands\black-brands2.png
+Content Type: image/png
+
+Uri: https://html.rrdevs.net/routex/assets/imgs/brands/black-brands/black-brands3.png
+File Name: C:\Downloaded Web Sites\html.rrdevs.net\routex\assets\imgs\brands\black-brands\black-brands3.png
+Content Type: image/png
+
+Uri: https://html.rrdevs.net/routex/assets/imgs/brands/black-brands/black-brands4.png
+File Name: C:\Downloaded Web Sites\html.rrdevs.net\routex\assets\imgs\brands\black-brands\black-brands4.png
+Content Type: image/png
+
+Uri: https://html.rrdevs.net/routex/assets/imgs/brands/black-brands/black-brands5.png
+File Name: C:\Downloaded Web Sites\html.rrdevs.net\routex\assets\imgs\brands\black-brands\black-brands5.png
+Content Type: image/png
+
+Uri: https://html.rrdevs.net/routex/assets/imgs/choose-us/choose-us-circle-img.png
+File Name: C:\Downloaded Web Sites\html.rrdevs.net\routex\assets\imgs\choose-us\choose-us-circle-img.png
+Content Type: image/png
+
+Uri: https://html.rrdevs.net/routex/assets/imgs/choose-us/choose-us-left-img.png
+File Name: C:\Downloaded Web Sites\html.rrdevs.net\routex\assets\imgs\choose-us\choose-us-left-img.png
+Content Type: image/png
+
+Uri: https://html.rrdevs.net/routex/assets/imgs/choose-us/choose-us-right-img.png
+File Name: C:\Downloaded Web Sites\html.rrdevs.net\routex\assets\imgs\choose-us\choose-us-right-img.png
+Content Type: image/png
+
+Uri: https://html.rrdevs.net/routex/assets/imgs/home-1/adventure/adventure-img1.png
+File Name: C:\Downloaded Web Sites\html.rrdevs.net\routex\assets\imgs\home-1\adventure\adventure-img1.png
+Content Type: image/png
+
+Uri: https://html.rrdevs.net/routex/assets/imgs/home-1/adventure/adventure-img2.png
+File Name: C:\Downloaded Web Sites\html.rrdevs.net\routex\assets\imgs\home-1\adventure\adventure-img2.png
+Content Type: image/png
+
+Uri: https://html.rrdevs.net/routex/assets/imgs/home-1/adventure/adventure-img3.png
+File Name: C:\Downloaded Web Sites\html.rrdevs.net\routex\assets\imgs\home-1\adventure\adventure-img3.png
+Content Type: image/png
+
+Uri: https://html.rrdevs.net/routex/assets/imgs/home-1/adventure/adventure-img4.png
+File Name: C:\Downloaded Web Sites\html.rrdevs.net\routex\assets\imgs\home-1\adventure\adventure-img4.png
+Content Type: image/png
+
+Uri: https://html.rrdevs.net/routex/assets/imgs/logo/favicon.svg
+File Name: C:\Downloaded Web Sites\html.rrdevs.net\routex\assets\imgs\logo\favicon.svg
+Content Type: image/svg+xml
+
+Uri: https://html.rrdevs.net/routex/assets/imgs/logo/logo.svg
+File Name: C:\Downloaded Web Sites\html.rrdevs.net\routex\assets\imgs\logo\logo.svg
+Content Type: image/svg+xml
+
+Uri: https://html.rrdevs.net/routex/assets/imgs/logo/offcanvas-logo.png
+File Name: C:\Downloaded Web Sites\html.rrdevs.net\routex\assets\imgs\logo\offcanvas-logo.png
+Content Type: image/png
+
+Uri: https://html.rrdevs.net/routex/assets/imgs/projact/projact-img1.jpg
+File Name: C:\Downloaded Web Sites\html.rrdevs.net\routex\assets\imgs\projact\projact-img1.jpg
+Content Type: image/jpeg
+
+Uri: https://html.rrdevs.net/routex/assets/imgs/projact/projact-img2.jpg
+File Name: C:\Downloaded Web Sites\html.rrdevs.net\routex\assets\imgs\projact\projact-img2.jpg
+Content Type: image/jpeg
+
+Uri: https://html.rrdevs.net/routex/assets/imgs/projact/projact-img3.jpg
+File Name: C:\Downloaded Web Sites\html.rrdevs.net\routex\assets\imgs\projact\projact-img3.jpg
+Content Type: image/jpeg
+
+Uri: https://html.rrdevs.net/routex/assets/imgs/projact/projact-img4.jpg
+File Name: C:\Downloaded Web Sites\html.rrdevs.net\routex\assets\imgs\projact\projact-img4.jpg
+Content Type: image/jpeg
+
+Uri: https://html.rrdevs.net/routex/assets/imgs/projact/projact-img5.jpg
+File Name: C:\Downloaded Web Sites\html.rrdevs.net\routex\assets\imgs\projact\projact-img5.jpg
+Content Type: image/jpeg
+
+Uri: https://html.rrdevs.net/routex/assets/imgs/projact/projact-small-img1.gif
+File Name: C:\Downloaded Web Sites\html.rrdevs.net\routex\assets\imgs\projact\projact-small-img1.gif
+Content Type: image/gif
+
+Uri: https://html.rrdevs.net/routex/assets/imgs/projact/projact-small-img2.gif
+File Name: C:\Downloaded Web Sites\html.rrdevs.net\routex\assets\imgs\projact\projact-small-img2.gif
+Content Type: image/gif
+
+Uri: https://html.rrdevs.net/routex/assets/imgs/projact/projact-small-img3.gif
+File Name: C:\Downloaded Web Sites\html.rrdevs.net\routex\assets\imgs\projact\projact-small-img3.gif
+Content Type: image/gif
+
+Uri: https://html.rrdevs.net/routex/assets/imgs/projact/projact-small-img4.gif
+File Name: C:\Downloaded Web Sites\html.rrdevs.net\routex\assets\imgs\projact\projact-small-img4.gif
+Content Type: image/gif
+
+Uri: https://html.rrdevs.net/routex/assets/imgs/projact/projact-small-img5.gif
+File Name: C:\Downloaded Web Sites\html.rrdevs.net\routex\assets\imgs\projact\projact-small-img5.gif
+Content Type: image/gif
+
+Uri: https://html.rrdevs.net/routex/assets/imgs/visa/visa-card-img1.png
+File Name: C:\Downloaded Web Sites\html.rrdevs.net\routex\assets\imgs\visa\visa-card-img1.png
+Content Type: image/png
+
+Uri: https://html.rrdevs.net/routex/assets/imgs/visa/visa-card-img2.png
+File Name: C:\Downloaded Web Sites\html.rrdevs.net\routex\assets\imgs\visa\visa-card-img2.png
+Content Type: image/png
+
+Uri: https://html.rrdevs.net/routex/assets/imgs/visa/visa-card-img3.png
+File Name: C:\Downloaded Web Sites\html.rrdevs.net\routex\assets\imgs\visa\visa-card-img3.png
+Content Type: image/png
+
+Uri: https://html.rrdevs.net/routex/assets/imgs/visa/visa-card-img4.png
+File Name: C:\Downloaded Web Sites\html.rrdevs.net\routex\assets\imgs\visa\visa-card-img4.png
+Content Type: image/png
+
+Uri: https://html.rrdevs.net/routex/assets/imgs/visa/visa-card-right-icon1.png
+File Name: C:\Downloaded Web Sites\html.rrdevs.net\routex\assets\imgs\visa\visa-card-right-icon1.png
+Content Type: image/png
+
+Uri: https://html.rrdevs.net/routex/assets/imgs/visa/visa-card-right-icon2.png
+File Name: C:\Downloaded Web Sites\html.rrdevs.net\routex\assets\imgs\visa\visa-card-right-icon2.png
+Content Type: image/png
+
+Uri: https://html.rrdevs.net/routex/assets/imgs/visa/visa-card-right-icon3.png
+File Name: C:\Downloaded Web Sites\html.rrdevs.net\routex\assets\imgs\visa\visa-card-right-icon3.png
+Content Type: image/png
+
+Uri: https://html.rrdevs.net/routex/assets/imgs/visa/visa-card-right-icon4.png
+File Name: C:\Downloaded Web Sites\html.rrdevs.net\routex\assets\imgs\visa\visa-card-right-icon4.png
+Content Type: image/png
+
+Uri: https://html.rrdevs.net/routex/blog-details.html
+File Name: C:\Downloaded Web Sites\html.rrdevs.net\routex\blog-details.html.htm
+Content Type: text/html
+
+Uri: https://html.rrdevs.net/routex/blog-grid.html
+File Name: C:\Downloaded Web Sites\html.rrdevs.net\routex\blog-grid.html.htm
+Content Type: text/html
+
+Uri: https://html.rrdevs.net/routex/coaching-details.html
+File Name: C:\Downloaded Web Sites\html.rrdevs.net\routex\coaching-details.html.htm
+Content Type: text/html
+
+Uri: https://html.rrdevs.net/routex/coaching.html
+File Name: C:\Downloaded Web Sites\html.rrdevs.net\routex\coaching.html.htm
+Content Type: text/html
+
+Uri: https://html.rrdevs.net/routex/contact.html
+File Name: C:\Downloaded Web Sites\html.rrdevs.net\routex\contact.html.htm
+Content Type: text/html
+
+Uri: https://html.rrdevs.net/routex/countrie-details.html
+File Name: C:\Downloaded Web Sites\html.rrdevs.net\routex\countrie-details.html.htm
+Content Type: text/html
+
+Uri: https://html.rrdevs.net/routex/countrie.html
+File Name: C:\Downloaded Web Sites\html.rrdevs.net\routex\countrie.html.htm
+Content Type: text/html
+
+Uri: https://html.rrdevs.net/routex/faq.html
+File Name: C:\Downloaded Web Sites\html.rrdevs.net\routex\faq.html.htm
+Content Type: text/html
+
+Uri: https://html.rrdevs.net/routex/gallery.html
+File Name: C:\Downloaded Web Sites\html.rrdevs.net\routex\gallery.html.htm
+Content Type: text/html
+
+Uri: https://html.rrdevs.net/routex/index-10.html
+File Name: C:\Downloaded Web Sites\html.rrdevs.net\routex\index-10.html.htm
+Content Type: text/html
+
+Uri: https://html.rrdevs.net/routex/index-2.html
+File Name: C:\Downloaded Web Sites\html.rrdevs.net\routex\index-2.html.htm
+Content Type: text/html
+
+Uri: https://html.rrdevs.net/routex/index-3.html
+File Name: C:\Downloaded Web Sites\html.rrdevs.net\routex\index-3.html.htm
+Content Type: text/html
+
+Uri: https://html.rrdevs.net/routex/index-4.html
+File Name: C:\Downloaded Web Sites\html.rrdevs.net\routex\index-4.html.htm
+Content Type: text/html
+
+Uri: https://html.rrdevs.net/routex/index-5.html
+File Name: C:\Downloaded Web Sites\html.rrdevs.net\routex\index-5.html.htm
+Content Type: text/html
+
+Uri: https://html.rrdevs.net/routex/index-6.html
+File Name: C:\Downloaded Web Sites\html.rrdevs.net\routex\index-6.html.htm
+Content Type: text/html
+
+Uri: https://html.rrdevs.net/routex/index-7.html
+File Name: C:\Downloaded Web Sites\html.rrdevs.net\routex\index-7.html.htm
+Content Type: text/html
+
+Uri: https://html.rrdevs.net/routex/index-8.html
+File Name: C:\Downloaded Web Sites\html.rrdevs.net\routex\index-8.html.htm
+Content Type: text/html
+
+Uri: https://html.rrdevs.net/routex/index-9.html
+File Name: C:\Downloaded Web Sites\html.rrdevs.net\routex\index-9.html.htm
+Content Type: text/html
+
+Uri: https://html.rrdevs.net/routex/index.html
+File Name: C:\Downloaded Web Sites\html.rrdevs.net\routex\index.html.htm
+Content Type: text/html
+
+Uri: https://html.rrdevs.net/routex/pricing.html
+File Name: C:\Downloaded Web Sites\html.rrdevs.net\routex\pricing.html.htm
+Content Type: text/html
+
+Uri: https://html.rrdevs.net/routex/story-details.html
+File Name: C:\Downloaded Web Sites\html.rrdevs.net\routex\story-details.html.htm
+Content Type: text/html
+
+Uri: https://html.rrdevs.net/routex/story.html
+File Name: C:\Downloaded Web Sites\html.rrdevs.net\routex\story.html.htm
+Content Type: text/html
+
+Uri: https://html.rrdevs.net/routex/team-details.html
+File Name: C:\Downloaded Web Sites\html.rrdevs.net\routex\team-details.html.htm
+Content Type: text/html
+
+Uri: https://html.rrdevs.net/routex/team.html
+File Name: C:\Downloaded Web Sites\html.rrdevs.net\routex\team.html.htm
+Content Type: text/html
+
+Uri: https://html.rrdevs.net/routex/visa-details.html
+File Name: C:\Downloaded Web Sites\html.rrdevs.net\routex\visa-details.html.htm
+Content Type: text/html
+
+Uri: https://html.rrdevs.net/routex/visa-offers.html
+File Name: C:\Downloaded Web Sites\html.rrdevs.net\routex\visa-offers.html.htm
+Content Type: text/html
+
+Uri: https://html.rrdevs.net/routex/visa.html
+File Name: C:\Downloaded Web Sites\html.rrdevs.net\routex\visa.html.htm
+Content Type: text/html
+
